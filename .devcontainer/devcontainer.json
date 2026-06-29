@@ -1,0 +1,15 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/dotnet",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dafny-lang.ide-vscode"
+      ],
+      "settings": {
+        "dafny.automaticVerification": "never"
+      }
+    }
+  },
+  "postCreateCommand": "sudo apt update && sudo apt install -y git-lfs && git lfs install"
+}
